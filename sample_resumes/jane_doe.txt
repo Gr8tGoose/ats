@@ -1,0 +1,16 @@
+Jane Doe
+jane.doe@example.com | (616) 555-0142
+Grand Rapids, MI
+
+SUMMARY
+HR leader with 12 years of experience in talent acquisition and employee relations.
+
+EXPERIENCE
+HR Director, Acme Foods            2018 - Present
+HR Manager, Widget Corp            2012 - 2018
+
+EDUCATION
+B.S. Human Resources Management, MSU
+
+SKILLS
+Recruiting, Onboarding, HRIS, Workday, Compliance, Excel, Leadership
